@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Esther Blessing Durojaye 
 
-<!--
-**durojayeesther090-rgb/durojayeesther090-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Cloud Administration & Technical Support Engineer
 
-Here are some ideas to get you started:
+Lagos, Nigeria
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I help HR Tech, Fintech, and B2B SaaS companies build secure, reliable cloud operations through Microsoft 365 administration, Azure, technical support, and cloud infrastructure management.
+
+---
+
+# Currently
+
+- Preparing for Microsoft Azure Fundamentals (AZ-900)
+- Building my Cloud Engineer Portfolio
+- Documenting my cloud learning journey
+- Growing my expertise in Microsoft Azure and Microsoft 365
+
+---
+
+# Technologies
+
+- Microsoft Azure
+- Microsoft 365
+- Microsoft Entra ID
+- Windows
+- PowerShell
+- Git & GitHub
+- ChatGPT
+- Claude
+- Copilot
+
+---
+
+## Let's Connect
+
+ **LinkedIn**
+https://www.linkedin.com/in/esther-blessing-durojaye
+ 
+ Open to connecting with cloud engineers, recruiters, founders, and IT professionals.
+
+---
+
+>       Documenting my journey, one cloud project at a time.
