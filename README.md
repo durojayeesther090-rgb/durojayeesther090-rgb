@@ -1,248 +1,97 @@
-# Hi, I'm Esther Blessing Durojaye 👋🏽
+Hi, I'm Esther Blessing Durojaye 👋🏽
+Infrastructure / DevOps Engineer for Startups & E-Commerce
 
-## Cloud Administration & Technical Support Engineer
+AWS • Terraform • Ansible • Docker • Kubernetes • CI/CD • Monitoring
 
-**Azure Administration • Cloud Infrastructure • Microsoft 365 • Technical Support**
+I help SaaS startups and e-commerce teams ship on infrastructure that is secure, highly available, and automated, so engineers spend time on product, not firefighting servers.
 
-I help organizations maintain **secure, reliable, and well-managed cloud environments** through Azure administration, Microsoft 365 administration, technical support, and cloud infrastructure management.
+Before DevOps, I spent years in IT support and systems administration (helpdesk, remote support, Microsoft 365, identity and access). That background is why my infrastructure is built to be operable, secure by default, and easy to hand over.
 
-I'm currently expanding my cloud engineering capabilities through **hands-on Azure projects**, focusing on infrastructure deployment, networking, security, governance, storage, compute, monitoring, troubleshooting, and automation.
+How I Can Help
+If your startup or store...	I build...
+Goes down under traffic spikes (sales, launches, payday)	Highly available, autoscaling infrastructure across multiple AZs
+Deploys by hand and fears releases	CI/CD pipelines with automated, repeatable deployments
+Has servers nobody can rebuild	Infrastructure as Code with Terraform and Ansible
+Handles payments or customer data	Least-privilege IAM, network segmentation, secrets management, audit-friendly setups
+Only finds out about problems from customers	Prometheus and Grafana dashboards and alerts on CPU, memory, disk, and network
+Is growing into containers	Docker and Kubernetes (EKS) platforms with autoscaling
 
----
+Best fit: early-stage fintech and SaaS startups, and e-commerce businesses that need reliable infrastructure without hiring a full DevOps team.
 
-## ☁️ Currently
+Open to: freelance, contract, and remote roles.
 
-*  Preparing for **Microsoft Azure Administrator Associate (AZ-104)**
-*  Building hands-on **Azure Cloud Engineering projects**
-*  Developing practical Azure administration and infrastructure skills
-* Strengthening my knowledge of cloud security and governance
-*  Learning Azure CLI, PowerShell, and Infrastructure as Code with Bicep
-*  Documenting my cloud engineering journey through real-world scenarios
+Featured Projects
+TrendNest: Production-Grade EKS Platform (in progress)
 
----
+Kubernetes platform on AWS built for a growing e-commerce workload.
 
-#  Azure Cloud Engineering Portfolio
+Terraform • EKS • Karpenter • ArgoCD • Canary Releases • SLOs • Chaos Testing
 
-This portfolio contains **scenario-based Azure projects** designed to demonstrate practical cloud administration and infrastructure management skills.
+Focus: autoscaling, high availability, safe deployments, and measurable reliability.
 
-### 01 — Secure Multi-Tier Enterprise Infrastructure
+Highly Available E-Commerce Platform on AWS
 
-Design and deployment of a segmented Azure environment with:
+PrestaShop e-commerce store deployed on AWS with infrastructure managed as code.
 
-`VNet • Subnets • NSGs • VMs • Load Balancer • Secure Access`
+AWS • Terraform • Ansible • EC2 • PrestaShop
 
-**AZ-104:** Virtual Networking + Compute
+View repo
 
----
+Drupal High-Availability Platform (in progress)
 
-### 02 — Highly Available E-Commerce Platform
+Multi-AZ web platform provisioned and configured end to end.
 
-Design of a scalable application environment capable of handling changing workloads using:
+Terraform • Ansible • Docker • Kubernetes • GitHub Actions • Prometheus • Grafana
 
-`VM Scale Sets • Load Balancer • Autoscaling • Storage`
+Azure Cloud Engineering Labs
 
-**AZ-104:** Compute + Networking + Storage
+Secure multi-tier networking and an autoscaling VM Scale Set e-commerce environment, built as AZ-104 practice scenarios.
 
----
+VNet • NSGs • Load Balancer • VM Scale Sets • Autoscaling • Bastion
 
-###  03 — Secure Cloud Storage & Data Protection
+ Toolbox
 
-Implementation of a secure cloud storage environment using:
+Infrastructure as Code & Automation Terraform • Ansible • Azure CLI • PowerShell • Bicep • ARM Templates
 
-`Blob Storage • Azure Files • SAS • RBAC • Soft Delete • Versioning • Lifecycle Management`
+Containers & Orchestration Docker • Docker Compose • Kubernetes (EKS)
 
-**AZ-104:** Storage + Governance
+CI/CD & Version Control GitHub Actions • Git • GitHub
 
----
+Cloud AWS • Microsoft Azure • IBM Cloud
 
-###  04 — Enterprise Governance & Cost Control
+Monitoring & Observability Prometheus • Grafana • Azure Monitor • Log Analytics
 
-Implementation of cloud governance controls including:
+Security & Identity IAM • RBAC • Microsoft Entra ID • Endpoint Security • Network Segmentation
 
-`Azure Policy • RBAC • Tags • Resource Locks • Budgets • Cost Management`
+Networking TCP/IP • DNS • DHCP • VPN • Load Balancing
 
-**AZ-104:** Identity & Governance
+Operations & Support Microsoft 365 • Active Directory • ServiceNow • Jira
 
----
-
-###  05 — Azure Monitoring & Disaster Recovery
-
-Implementation of operational monitoring and recovery capabilities using:
-
-`Azure Monitor • Log Analytics • Alerts • Action Groups • Azure Backup • Recovery Services`
-
-**AZ-104:** Monitoring + Compute
-
----
-
-#  What I'm Building
-
-```text
-Azure Administration
+🧭 How I Work
+text
+Understand your stack and goals
         ↓
-Cloud Infrastructure
+Design for availability and security
         ↓
-Security & Governance
+Automate with code (repeatable, reviewable)
         ↓
-Monitoring & Troubleshooting
+Monitor and alert
         ↓
-Automation & Infrastructure as Code
-        ↓
-Cloud Engineering
-```
+Document and hand over
 
-My goal isn't simply to learn Azure services individually.
+Every project I ship is documented with architecture diagrams, deployment steps, validation tests, and lessons learned, so your team can run it without me.
 
-I'm learning how to **design, deploy, secure, manage, monitor, troubleshoot, and document cloud environments**.
+🎓 Certifications & Education
+Microsoft Azure Fundamentals (AZ-900) 
+Microsoft Security, Compliance, and Identity Fundamentals (SC-900) 
+Microsoft Azure Administrator (AZ-104): in progress
+AWS DevOps Expert 
+IBM Cloud Core Essentials • Cisco Networking Basics • Cisco Networks & Network Security • Google Foundations of Cybersecurity
+HND Physics with Electronics, Federal Polytechnic Ilaro (Distinction)
+🤝 Let's Work Together
 
----
+If you're running a startup or an online store and want infrastructure that scales, stays up, and deploys without drama, reach out.
 
-#  Technologies & Tools
-
-### Microsoft Cloud
-
-* Microsoft Azure
-* Microsoft 365
-* Microsoft Entra ID
-* Azure Virtual Machines
-* Azure Virtual Network
-* Azure Storage
-* Azure Monitor
-* Azure Backup
-* Azure Policy
-* Azure RBAC
-
-### Cloud & Infrastructure
-
-* Virtual Networks
-* Subnets
-* Network Security Groups
-* Load Balancing
-* VM Scale Sets
-* Storage Management
-* Identity & Access Management
-* Cloud Governance
-* Monitoring & Troubleshooting
-
-### Automation
-
-* Azure CLI
-* PowerShell
-* Azure Bicep
-* ARM Templates
-
-### Productivity & Support
-
-* Windows
-* Microsoft 365 Administration
-* SharePoint
-* OneDrive
-* Microsoft Teams
-* Git & GitHub
-
-### AI Tools
-
-* ChatGPT
-* Microsoft Copilot
-* Claude
-
----
-
-#  AZ-104 Skills Coverage
-
-| AZ-104 Area                 | Portfolio Projects                 |
-| --------------------------- | ---------------------------------- |
-|  Identity & Governance    | Project 03, Project 04             |
-| Storage                  | Project 02, Project 03             |
-| Compute                  | Project 01, Project 02, Project 05 |
-| Virtual Networking       | Project 01, Project 02             |
-| Monitoring & Maintenance | Project 02, Project 05             |
-
----
-
-#  Hands-On & Documentation
-
-Each project is documented with:
-
-* Architecture diagrams
-* Azure Portal screenshots
-* Azure CLI commands
-* PowerShell commands
-* Bicep templates
-* Configuration steps
-* Validation tests
-* Troubleshooting scenarios
-* Security considerations
-* Lessons learned
-
-> **The goal is to show not only what I deployed, but why I deployed it, how I secured it, and how I would troubleshoot it.**
-
----
-
-#  My Cloud Engineering Journey
-
-```text
-IT Support
-     ↓
-Cloud Administration
-     ↓
-Azure Administration
-     ↓
-Infrastructure & Automation
-     ↓
-Cloud Engineering
-     ↓
-DevOps
-```
-
-I'm documenting this journey publicly through hands-on projects, technical documentation, experiments, and continuous learning.
-
----
-
-#  Certifications & Learning
-
-### Microsoft Azure
-
-* Microsoft Azure Fundamentals — **AZ-900** ✅
-* Microsoft Azure Administrator — **AZ-104** *(in progress)*
-
-  ### CISCO
-* IT Support
-* Network Engineer
-
-### IBM
-* Cloud Practionner Core
-
-### Continuing Development
-
-* Azure Administration
-* Cloud Infrastructure
-* Cloud Security
-* Microsoft 365 Administration
-* PowerShell
-* Infrastructure as Code
-* DevOps fundamentals
-
----
-
-# 🤝 Let's Connect
-
-### LinkedIn
-
-[Esther Blessing Durojaye](https://www.linkedin.com/in/esther-blessing-durojaye)
-
-I'm open to connecting with:
-
-* Cloud Engineers
-* Azure Administrators
-* DevOps Engineers
-* IT Professionals
-* Recruiters
-* Founders
-* Technology teams
-
----
-
->  **Documenting my journey, one cloud project at a time.**
-
-**Build. Secure. Monitor. Troubleshoot. Automate.**
+💼 LinkedIn: Esther Blessing Durojaye
+📧 durojayeesther090@gmail.com
+📄 Resume
